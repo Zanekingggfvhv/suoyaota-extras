@@ -1,0 +1,25 @@
+{
+  "month": "2026-07",
+  "username": "@Mimiwftt",
+  "extracted_at": "2026-07-01T12:00:00Z",
+  "post_count": 0,
+  "crawl_status": "profile_only",
+  "profile": {
+    "name": "Mistery",
+    "user_id": "2039807378200428544",
+    "followers": 21048,
+    "following": 282,
+    "total_tweets": 4172,
+    "verified": true,
+    "joined": "2026-04-02",
+    "description": "德充符 姐不建群，姐不收费，谨慎骗子！股市按摩师，修的是心法。不执着涨跌，不沉迷情绪，在市场中修心，在波动中成长。看盘，更看人性；交易，更修内心。",
+    "description_analysis": {
+      "key_themes": ["修心", "交易心理", "人性", "波动", "心法"],
+      "tone": "禅意、哲理、温和",
+      "target_audience": "A股散户投资者",
+      "risk_disclaimer": "姐不建群，姐不收费，谨慎骗子！"
+    }
+  },
+  "abstracts": [],
+  "crawl_note": "X/Twitter 访客模式API已限制时间线访问（返回TimelineTerminateTimeline）。无法获取用户推文内容。需要以下方案之一：\n1. X账号cookie登录（twikit库）\n2. 可用的nitter实例\n3. Twitter API付费密钥\n4. 固定IP + 浏览器自动化（Playwright）绕过限制\n\n当前已通过fxtwitter API获取到用户基础资料。"
+}

@@ -1,0 +1,29 @@
+{
+  "username": "Mimiwftt",
+  "name": "Mistery",
+  "user_id": "2039807378200428544",
+  "bio": "德充符 姐不建群，姐不收费，谨慎骗子！\n\n股市按摩师，修的是心法。\n不执着涨跌，不沉迷情绪，在市场中修心，在波动中成长。\n看盘，更看人性；交易，更修内心。",
+  "followers": 21048,
+  "following": 282,
+  "tweet_count": 4172,
+  "likes": 9373,
+  "media_count": 310,
+  "verified": true,
+  "joined": "2026-04-02T20:50:18+00:00",
+  "avatar_url": "https://pbs.twimg.com/profile_images/2057733116698226688/egH3YLFt_normal.jpg",
+  "location": "",
+  "website": null,
+  "category": "stock_trading_psychology",
+  "tags": ["stock_market", "trading_psychology", "chinese_market", "mindset_trading", "technical_analysis"],
+  "analysis": {
+    "style": "交易心理与心法导师，强调\"修心\"而非纯粹的技术分析",
+    "strengths": ["交易心理学", "市场情绪分析", "散户心理洞察"],
+    "focus_areas": ["A股市场", "交易心态", "人性博弈"],
+    "risk_management": "从简介看，强调不执着涨跌，风险意识较强",
+    "unique_selling_point": "与传统的纯技术分析KOL不同，Mistery侧重于交易心理和心法修炼"
+  },
+  "data_source": "fxtwitter_api",
+  "crawl_status": "profile_only",
+  "crawl_note": "X/Twitter 访客API已限制时间线访问。仅获取了用户资料信息。需要X账号登录或nitter实例获取完整推文。",
+  "last_updated": "2026-07-01T12:00:00Z"
+}

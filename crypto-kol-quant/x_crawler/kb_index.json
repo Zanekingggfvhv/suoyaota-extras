@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "last_full_crawl": "2026-07-01T00:00:00Z",
+  "users": {
+    "@Mimiwftt": {
+      "first_seen": "2026-07-01",
+      "last_crawl": "2026-07-01T12:00:00Z",
+      "total_posts_extracted": 0,
+      "avg_daily_posts": null,
+      "primary_categories": [
+        "sentiment",
+        "psychological",
+        "technical"
+      ],
+      "directional_bias": null,
+      "account_info": {
+        "name": "Mistery",
+        "user_id": "2039807378200428544",
+        "followers": 21048,
+        "following": 282,
+        "tweets_count": 4172,
+        "verified": true,
+        "joined": "2026-04-02",
+        "description": "德充符 姐不建群，姐不收费，谨慎骗子！股市按摩师，修的是心法。不执着涨跌，不沉迷情绪，在市场中修心，在波动中成长。看盘，更看人性；交易，更修内心。",
+        "category": "股票交易 / 交易心理 / 股市按摩师",
+        "crawl_status": "partial",
+        "crawl_note": "X/Twitter API 已限制访客模式访问用户时间线。已获取用户资料信息，但无法获取推文内容。需要 X 账号登录或使用 nitter 实例。"
+      }
+    },
+    "Mimiwftt": {
+      "last_crawl": "2026-06-04T18:58:53.106865",
+      "total_posts_extracted": 20
+    }
+  }
+}

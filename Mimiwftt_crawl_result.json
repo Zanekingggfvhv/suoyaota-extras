@@ -1,0 +1,25 @@
+{
+  "handle": "Mimiwftt",
+  "crawled_at": "2026-06-04T08:16:51.414001+00:00",
+  "result": {
+    "source": "fxtwitter",
+    "user": {
+      "username": "Mimiwftt",
+      "name": "Mistery",
+      "user_id": "2039807378200428544",
+      "followers": 21048,
+      "following": 282,
+      "tweets_count": 4172,
+      "likes": 9373,
+      "media_count": 310,
+      "description": "德充符 姐不建群，姐不收费，谨慎骗子！\n\n股市按摩师，修的是心法。\n不执着涨跌，不沉迷情绪，在市场中修心，在波动中成长。\n看盘，更看人性；交易，更修内心。",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2057733116698226688/egH3YLFt_normal.jpg",
+      "joined": "Thu Apr 02 20:50:18 +0000 2026",
+      "verified": true,
+      "location": "",
+      "website": null
+    },
+    "tweets": [],
+    "success": true
+  }
+}

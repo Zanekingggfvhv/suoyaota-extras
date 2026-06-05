@@ -1,0 +1,27 @@
+{
+  "data": {
+    "user": {
+      "result": {
+        "__typename": "User",
+        "timeline_v2": {
+          "timeline": {
+            "instructions": [
+              {
+                "type": "TimelineClearCache"
+              },
+              {
+                "direction": "TopAndBottom",
+                "type": "TimelineTerminateTimeline"
+              }
+            ],
+            "metadata": {
+              "scribeConfig": {
+                "page": "profileBestHighlights"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
